@@ -1,0 +1,4 @@
+model,accuracy_mean,accuracy_std,f1_macro_mean,f1_macro_std,parameters,epochs,note
+AST transfer (frozen),0.988,0.011,0.987,0.011,86187264,0,"frozen AudioSet transformer, logistic head"
+Deeper CNN + augmentation,0.812,0.037,0.81,0.042,242250,35,"from scratch, augmented batches"
+Small CNN,0.81,0.048,0.802,0.058,24170,40,from scratch on the log-mel image

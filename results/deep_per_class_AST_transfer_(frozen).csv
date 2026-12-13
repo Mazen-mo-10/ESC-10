@@ -1,0 +1,13 @@
+,precision,recall,f1-score,support
+chainsaw,1.0,0.975,0.987,40.0
+clock_tick,1.0,1.0,1.0,40.0
+crackling_fire,0.974,0.95,0.962,40.0
+crying_baby,1.0,1.0,1.0,40.0
+dog,1.0,1.0,1.0,40.0
+helicopter,0.952,1.0,0.976,40.0
+rain,0.95,0.95,0.95,40.0
+rooster,1.0,1.0,1.0,40.0
+sea_waves,1.0,1.0,1.0,40.0
+sneezing,1.0,1.0,1.0,40.0
+macro avg,0.988,0.988,0.987,400.0
+weighted avg,0.988,0.988,0.987,400.0

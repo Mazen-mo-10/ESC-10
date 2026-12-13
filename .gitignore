@@ -1,0 +1,47 @@
+
+# ==============================
+# Python Environment
+# ==============================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ==============================
+# Dataset - ESC-50
+# ==============================
+ESC-50-master/
+esc50.zip
+
+# Audio Dataset (169 MB)
+data/audio/*
+!data/audio/README.md
+
+# Processed Data
+data/processed/*
+!data/processed/README.md
+
+# Temporary Results
+results/figures/*.png
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# ==============================
+# Cache and Temporary Files
+# ==============================
+*.log
+.DS_Store
+*.tmp
+
+# ==============================
+# Large Archives
+# ==============================
+*.zip
+*.tar
+*.gz
